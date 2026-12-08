@@ -137,7 +137,7 @@ void setup() {
       // now the fourth parameter should be an int between 0 and 3 ( to be increased... ), fifth should be between 0 and 10
       // it is depositing all the needed information for the next token (pair of two symbols) emotion and location respectively
       token.setup(xPos, yPos, 20, currentLocation(locationColumn[j], 0) , currentEmotion(emotionColumn[j] , 0) );
-      yPos = yPos + 25;
+      yPos = yPos + 50;
     }
     // moves onto the next hour until 0 to 23 is complete
     xPos = xPos + 55;
